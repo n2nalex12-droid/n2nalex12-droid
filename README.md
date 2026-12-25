@@ -32,7 +32,6 @@ I build ambitious, end-to-end software across low-level networking, autonomous A
 | **[CouchStream](https://github.com/n2nalex12-droid/couchstream)** | Self-hosted, E2E-encrypted 2-player cloud gaming with virtual Xbox 360 controllers, adaptive bitrate (480p–1080p60), and CGNAT-friendly Tailscale routing. | `Python` `WebRTC` `Kotlin` `Android TV` |
 | **[Auto-Society 3D](https://github.com/n2nalex12-droid/Auto-Soc)** | Zero-player autonomous 3D civilization simulator where AI agents build settlements, farms, markets, and watchtowers from scratch. | `TypeScript` `Three.js` `Electron` `Capacitor` |
 | **[WebSentry v2.1](https://github.com/n2nalex12-droid/claude-kali)** | 61-module authorized web pentesting &amp; bug bounty vulnerability detector covering injection, JWT, GraphQL, SSTI, and request smuggling (enforced `--authorized` gate). | `Python` `AppSec` `Pentesting` |
-| **[Pocket Antigravity](https://github.com/n2nalex12-droid/Pocket-anti-gravity-)** | *(In design)* Architecture for an offline, on-device AI coding agent targeting 2 GB RAM ARM64 Android devices. | `Kotlin` `Architecture` `Edge AI` |
 
 ### Core Focus
 
